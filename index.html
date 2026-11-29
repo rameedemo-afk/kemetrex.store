@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="meta-title">Kemetrex — متجر الكتب الرقمية والمنتجات الرقمية PDF</title>
+  <meta id="meta-description" name="description" content="اشترِ وحمّل أفضل كتب الـ PDF والمنتجات الرقمية وأدلة الذكاء الاصطناعي فورًا عبر PayPal و Stripe." />
+  <meta id="meta-keywords" name="keywords" content="kemetrex, digital store, pdf books, ai content creation, كتب pdf, متجر رقمي" />
+  <meta id="og-title" property="og:title" content="Kemetrex — Digital Books & PDF Store" />
+  <meta id="og-description" property="og:description" content="Instant PDF & Digital Product Downloads via PayPal & Stripe (USD)." />
+  <meta id="og-image" property="og:image" content="https://kemetrex.store/assets/cover-ai-content-guide.jpg" />
+  <link rel="canonical" href="https://kemetrex.store" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="announcement-bar" class="announcement-bar"></div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand" id="brand-home">
+        <span class="brand-mark" id="brand-mark">K</span>
+        <img id="brand-logo" class="brand-logo" alt="Kemetrex" style="display:none;" />
+        <span id="brand-name">KEMETREX</span>
+      </div>
+
+      <nav class="nav-links" id="main-nav"></nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost-light btn-sm" id="lang-toggle">EN</button>
+        <button class="btn btn-ghost-light btn-sm" id="cart-btn">
+          <span id="cart-label">السلة</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" id="auth-btn">تسجيل الدخول</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root" style="flex:1;"></main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid" id="footer-grid"></div>
+      <div class="footer-bottom">
+        <span id="footer-copy">© 2026 Kemetrex.store</span>
+        <span id="footer-tz">Timezone: Australia/Sydney • Currency: USD ($)</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/config.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

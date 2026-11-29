@@ -1,0 +1,7 @@
+{
+  "name": "kemetrex-com-digital-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kemetrex.com Bilingual Digital Store on Cloudflare Pages + Supabase"
+}

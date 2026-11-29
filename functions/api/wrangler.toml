@@ -1,0 +1,8 @@
+name = "kemetrex-store"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "."
+
+[vars]
+TIMEZONE = "Australia/Sydney"
+CURRENCY = "USD"
+SITE_URL = "https://kemetrex.store"
